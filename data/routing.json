@@ -1,5 +1,5 @@
 {
-  "snapshotGeneratedAt": "2026-10-19T16:09:21.634Z",
+  "snapshotGeneratedAt": "2026-11-30T21:02:49.903Z",
   "thresholds": {
     "okBelowPercent": 80,
     "fullAtPercent": 95
@@ -10,9 +10,9 @@
       "pool": "claude",
       "agent": "Claude-agent",
       "sourceId": "claude-code",
-      "percent": 21,
+      "percent": 0,
       "capped": [],
-      "measuredAt": "2026-10-19T16:09:21.634Z",
+      "measuredAt": "2026-11-16T09:04:43.890Z",
       "maxAgeMinutes": 60,
       "collectionMode": "automatic",
       "unmetered": false,
@@ -22,9 +22,9 @@
       "pool": "openai",
       "agent": "Codex-agent",
       "sourceId": "openai-buzz",
-      "percent": 22,
+      "percent": 1,
       "capped": [],
-      "measuredAt": "2026-10-19T16:09:21.634Z",
+      "measuredAt": "2026-11-30T21:02:49.903Z",
       "maxAgeMinutes": 15,
       "collectionMode": "automatic",
       "unmetered": false,
@@ -34,11 +34,20 @@
       "pool": "cursor",
       "agent": "Cursor Builder",
       "sourceId": "cursor-agent",
-      "percent": 36.1,
-      "capped": [],
-      "measuredAt": "2026-10-19T13:08:14.334Z",
+      "percent": 26,
+      "capped": [
+        {
+          "id": "on-demand",
+          "percent": 98.1
+        },
+        {
+          "id": "grok-bot",
+          "percent": 85
+        }
+      ],
+      "measuredAt": "2026-09-03T06:52:26.000Z",
       "maxAgeMinutes": 60,
-      "collectionMode": "automatic",
+      "collectionMode": "manual",
       "unmetered": false,
       "reason": "Highest capacity meter; capped meters reported separately."
     },
@@ -52,21 +61,21 @@
       "maxAgeMinutes": 15,
       "collectionMode": "unavailable",
       "unmetered": false,
-      "reason": "Prepaid credits, flex window. Last resort until a live meter exists. Sail Usage API /v2/usage/summary was unreachable. No usage fabricated.",
+      "reason": "Prepaid credits, flex window. Last resort until a live meter exists. Sail Usage API /v2/usage/summary was unreachable (HTTP 503). No usage fabricated.",
       "paid": true
     },
     "openrouter": {
       "pool": "openrouter",
       "agent": "or-worker",
       "sourceId": "openrouter",
-      "percent": 100,
+      "percent": 93.5,
       "capped": [
         {
           "id": "key-limit",
-          "percent": 14.7
+          "percent": 0
         }
       ],
-      "measuredAt": "2026-10-19T16:09:21.634Z",
+      "measuredAt": "2026-11-30T21:02:49.903Z",
       "maxAgeMinutes": 15,
       "collectionMode": "automatic",
       "unmetered": false,
