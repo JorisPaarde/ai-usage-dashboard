@@ -1,6 +1,6 @@
 {
   "version": "1.9.0",
-  "measuredAt": "2026-12-03T07:01:24.237Z",
+  "measuredAt": "2026-12-03T09:38:48.817Z",
   "timezone": "Europe/Amsterdam",
   "sources": [
     {
@@ -8,7 +8,7 @@
       "name": "Cursor Agent",
       "status": "measured",
       "collectionMode": "manual",
-      "reason": "Signed-in reading from cursor.com/dashboard/spending at 2026-09-03T06:52:26Z: cycle reset 2026-09-24. Included Cursor Models 26%, Other Models 26%. On-demand USD 73.60/75. Grok Bot weekly 85%, resets 2026-09-07. Capacity meters are plan headroom; capped meters are separate limits. STALE: Manual reading 2184 hour(s) old at this collect; no local meter exists for this source, so this run did not re-measure it.",
+      "reason": "Signed-in reading from cursor.com/dashboard/spending at 2026-09-03T06:52:26Z: cycle reset 2026-09-24. Included Cursor Models 26%, Other Models 26%. On-demand USD 73.60/75. Grok Bot weekly 85%, resets 2026-09-07. Capacity meters are plan headroom; capped meters are separate limits. STALE: Manual reading 2187 hour(s) old at this collect; no local meter exists for this source, so this run did not re-measure it.",
       "usage": null,
       "limit": null,
       "unit": "mixed (see components)",
@@ -61,19 +61,19 @@
         "weeklyTarget": null
       },
       "history": [],
-      "measuredAt": "2026-12-03T07:01:24.237Z"
+      "measuredAt": "2026-12-03T09:38:48.817Z"
     },
     {
       "id": "grok-bot",
       "name": "Grok Bot",
       "status": "unknown",
       "collectionMode": "unavailable",
-      "reason": "GetSandUsageStatus was unavailable (HTTP 401). Cursor access token was rejected; re-sign-in to the Cursor app and retry. No Grok Bot figures fabricated.",
+      "reason": "GetSandUsageStatus was unavailable. No Grok Bot figures fabricated.",
       "usage": null,
       "limit": null,
       "unit": "mixed (see components)",
       "resetDate": null,
-      "lastUpdate": "2026-12-03T07:01:24.237Z",
+      "lastUpdate": "2026-12-03T09:38:48.817Z",
       "coverageStart": null,
       "breakdown": null,
       "components": null,
@@ -84,7 +84,7 @@
         "weeklyTarget": null
       },
       "history": [],
-      "measuredAt": "2026-12-03T07:01:24.237Z"
+      "measuredAt": "2026-12-03T09:38:48.817Z"
     }
   ]
 }
