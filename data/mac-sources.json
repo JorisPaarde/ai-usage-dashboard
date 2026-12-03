@@ -1,6 +1,6 @@
 {
   "version": "1.9.0",
-  "measuredAt": "2026-12-03T05:46:04.113Z",
+  "measuredAt": "2026-12-03T06:01:08.083Z",
   "timezone": "Europe/Amsterdam",
   "sources": [
     {
@@ -61,7 +61,7 @@
         "weeklyTarget": null
       },
       "history": [],
-      "measuredAt": "2026-12-03T05:46:04.113Z"
+      "measuredAt": "2026-12-03T06:01:08.083Z"
     },
     {
       "id": "grok-bot",
@@ -73,7 +73,7 @@
       "limit": null,
       "unit": "mixed (see components)",
       "resetDate": null,
-      "lastUpdate": "2026-12-03T05:46:04.113Z",
+      "lastUpdate": "2026-12-03T06:01:08.083Z",
       "coverageStart": null,
       "breakdown": null,
       "components": null,
@@ -84,7 +84,7 @@
         "weeklyTarget": null
       },
       "history": [],
-      "measuredAt": "2026-12-03T05:46:04.113Z"
+      "measuredAt": "2026-12-03T06:01:08.083Z"
     }
   ]
 }
