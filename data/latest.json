@@ -1,6 +1,6 @@
 {
   "version": "1.9.0",
-  "generatedAt": "2026-11-30T21:02:49.903Z",
+  "generatedAt": "2026-12-04T11:01:29.072Z",
   "timezone": "Europe/Amsterdam",
   "scheduleNote": "Split meter: Linux box cron (scripts/box-snapshot.sh) measures box sources and merges data/mac-sources.json; Mac LaunchAgent (scripts/mac-snapshot.sh) publishes Cursor Agent + Grok Bot. LLM-free, no cloud agent. Pages \"Alles updaten\" only re-fetches published latest.json. Box-online badge uses generatedAt age (~20 min).",
   "routing": {
@@ -25,12 +25,12 @@
       "name": "OpenAI (ChatGPT/Codex)",
       "status": "measured",
       "collectionMode": "automatic",
-      "reason": "Live from the signed-in Codex account via codex app-server account/rateLimits/read (no model call, no token cost): 5-hour 0% (resets 2026-12-01T02:02:52.000Z); Weekly 1% (resets 2026-12-02T19:51:52.000Z). Same figure the provider shows.",
+      "reason": "Live from the signed-in Codex account via codex app-server account/rateLimits/read (no model call, no token cost): 5-hour 0% (resets 2026-12-04T16:01:30.000Z); Weekly 0% (resets 2026-12-11T11:01:30.000Z). Same figure the provider shows.",
       "usage": null,
       "limit": null,
       "unit": "mixed (see components)",
-      "resetDate": "2026-12-01T02:02:52.000Z",
-      "lastUpdate": "2026-11-30T21:02:49.903Z",
+      "resetDate": "2026-12-04T16:01:30.000Z",
+      "lastUpdate": "2026-12-04T11:01:29.072Z",
       "coverageStart": null,
       "breakdown": null,
       "components": [
@@ -41,16 +41,16 @@
           "usage": 0,
           "limit": 100,
           "unit": "% of 5-hour Codex limit",
-          "resetDate": "2026-12-01T02:02:52.000Z"
+          "resetDate": "2026-12-04T16:01:30.000Z"
         },
         {
           "id": "weekly",
           "label": "Weekly",
           "role": "capacity",
-          "usage": 1,
+          "usage": 0,
           "limit": 100,
           "unit": "% of weekly Codex limit",
-          "resetDate": "2026-12-02T19:51:52.000Z"
+          "resetDate": "2026-12-11T11:01:30.000Z"
         }
       ],
       "usageUrl": "https://chatgpt.com/#settings/Usage",
@@ -66,7 +66,7 @@
       "name": "Cursor Agent",
       "status": "measured",
       "collectionMode": "manual",
-      "reason": "Signed-in reading from cursor.com/dashboard/spending at 2026-09-03T06:52:26Z: cycle reset 2026-09-24. Included Cursor Models 26%, Other Models 26%. On-demand USD 73.60/75. Grok Bot weekly 85%, resets 2026-09-07. Capacity meters are plan headroom; capped meters are separate limits. STALE: Manual reading 2121 hour(s) old at this collect; no local meter exists for this source, so this run did not re-measure it.",
+      "reason": "Signed-in reading from cursor.com/dashboard/spending at 2026-09-03T06:52:26Z: cycle reset 2026-09-24. Included Cursor Models 26%, Other Models 26%. On-demand USD 73.60/75. Grok Bot weekly 85%, resets 2026-09-07. Capacity meters are plan headroom; capped meters are separate limits. STALE: Manual reading 2212 hour(s) old at this collect; no local meter exists for this source, so this run did not re-measure it.",
       "usage": null,
       "limit": null,
       "unit": "mixed (see components)",
@@ -119,20 +119,19 @@
         "weeklyTarget": null
       },
       "history": [],
-      "stale": true,
-      "measuredAt": "2026-11-30T16:20:39.682Z"
+      "measuredAt": "2026-12-04T10:58:40.329Z"
     },
     {
       "id": "grok-bot",
       "name": "Grok Bot",
       "status": "unknown",
       "collectionMode": "unavailable",
-      "reason": "STALE (Mac meter 5 hour(s) old, threshold 2h). GetSandUsageStatus was unavailable (HTTP 401). Cursor access token was rejected; re-sign-in to the Cursor app and retry. No Grok Bot figures fabricated.",
+      "reason": "GetSandUsageStatus was unavailable (HTTP 401). Cursor access token was rejected; re-sign-in to the Cursor app and retry. No Grok Bot figures fabricated.",
       "usage": null,
       "limit": null,
       "unit": "mixed (see components)",
       "resetDate": null,
-      "lastUpdate": "2026-11-30T16:20:39.682Z",
+      "lastUpdate": "2026-12-04T10:58:40.329Z",
       "coverageStart": null,
       "breakdown": null,
       "components": null,
@@ -143,25 +142,24 @@
         "weeklyTarget": null
       },
       "history": [],
-      "stale": true,
-      "measuredAt": "2026-11-30T16:20:39.682Z"
+      "measuredAt": "2026-12-04T10:58:40.329Z"
     },
     {
       "id": "claude-code",
       "name": "Claude Code",
       "status": "measured",
       "collectionMode": "automatic",
-      "reason": "Cached signed-in Claude.ai OAuth usage (measured 2026-11-16T09:04:43.890Z, source=haiku) via Haiku Messages rate-limit headers (oauth/usage 403 fallback): session 0% (resets 2026-11-16T11:30:00.000Z); weekly all-models 0% (resets 2026-11-21T07:00:00.000Z). Claude OAuth token rejected by the usage API (HTTP 401); re-auth or refresh CLAUDE_CODE_OAUTH_TOKEN, then collect again. Same local-login pattern as Codex (no browser scrape). Local transcript detail: 147519 tokens this month (139345 prompt/cache + 8174 output) across 11 assistant messages, measured from local Claude Code transcripts. Transcript coverage this month starts 2026-11-04T15:08:11.021Z.",
+      "reason": "Cached signed-in Claude.ai OAuth usage (measured 2026-11-16T09:04:43.890Z, source=haiku) via Haiku Messages rate-limit headers (oauth/usage 403 fallback): session 0% (resets 2026-11-16T11:30:00.000Z); weekly all-models 0% (resets 2026-11-21T07:00:00.000Z). Same local-login pattern as Codex (no browser scrape). Local transcript detail: 0 tokens this month (0 prompt/cache + 0 output) across 0 assistant messages, measured from local Claude Code transcripts.",
       "usage": null,
       "limit": null,
       "unit": "mixed (see components)",
       "resetDate": "2026-11-21T07:00:00.000Z",
       "lastUpdate": "2026-11-16T09:04:43.890Z",
-      "coverageStart": "2026-11-04T15:08:11.021Z",
+      "coverageStart": null,
       "breakdown": {
-        "promptTokens": 139345,
-        "outputTokens": 8174,
-        "generations": 11
+        "promptTokens": 0,
+        "outputTokens": 0,
+        "generations": 0
       },
       "components": [
         {
@@ -189,36 +187,19 @@
         "monthly": null,
         "weeklyTarget": null
       },
-      "history": [
-        {
-          "date": "2026-11-04",
-          "usage": 127461
-        },
-        {
-          "date": "2026-11-06",
-          "usage": 20058
-        },
-        {
-          "date": "2026-11-20",
-          "usage": 0
-        },
-        {
-          "date": "2026-11-27",
-          "usage": 0
-        }
-      ]
+      "history": []
     },
     {
       "id": "openrouter",
       "name": "OpenRouter",
       "status": "measured",
       "collectionMode": "automatic",
-      "reason": "Live from OpenRouter account balance 5.20 USD remaining (74.797709542 / 80 USD used); key cap 0 / 50 USD used (secondary). Headline is account balance from GET /api/v1/credits (total_credits − total_usage); key cap is secondary. Read-only (no model call). Same figures as openrouter.ai/workspaces/default.",
-      "usage": 5.202290457999993,
+      "reason": "Live from OpenRouter account balance 5.20 USD remaining (74.797710442 / 80 USD used); key cap 0 / 50 USD used (secondary). Headline is account balance from GET /api/v1/credits (total_credits − total_usage); key cap is secondary. Read-only (no model call). Same figures as openrouter.ai/workspaces/default.",
+      "usage": 5.202289558000004,
       "limit": null,
       "unit": "USD",
       "resetDate": null,
-      "lastUpdate": "2026-11-30T21:02:49.903Z",
+      "lastUpdate": "2026-12-04T11:01:29.072Z",
       "coverageStart": null,
       "breakdown": null,
       "components": [
@@ -226,7 +207,7 @@
           "id": "credits",
           "label": "Account balance",
           "role": "capacity",
-          "usage": 74.797709542,
+          "usage": 74.797710442,
           "limit": 80,
           "unit": "USD",
           "resetDate": null
